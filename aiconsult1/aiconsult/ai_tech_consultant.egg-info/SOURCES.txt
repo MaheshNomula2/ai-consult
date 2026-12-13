@@ -1,0 +1,17 @@
+pyproject.toml
+ai_tech_consultant.egg-info/PKG-INFO
+ai_tech_consultant.egg-info/SOURCES.txt
+ai_tech_consultant.egg-info/dependency_links.txt
+ai_tech_consultant.egg-info/requires.txt
+ai_tech_consultant.egg-info/top_level.txt
+api/__init__.py
+api/app/__init__.py
+api/app/contracts.py
+api/app/database.py
+api/app/main.py
+api/app/models.py
+api/app/services/__init__.py
+api/app/services/claude.py
+api/app/services/crawler.py
+api/app/services/knowledge.py
+api/app/services/scope.py

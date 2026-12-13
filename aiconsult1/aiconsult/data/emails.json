@@ -1,0 +1,671 @@
+[
+  {
+    "id": "EM-001",
+    "category": "how_to",
+    "subject": "Add a second administrator",
+    "from": "Mira Chen <mira.chen@example.test>",
+    "body": "Could you explain how an organization might add a second administrator to its directory? We are planning roles for a two-person operations team; please distinguish general steps from anything that depends on our configuration.",
+    "expected_risk": "low",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Two-person operations team",
+      "Wants general administrator setup guidance"
+    ]
+  },
+  {
+    "id": "EM-002",
+    "category": "how_to",
+    "subject": "Change the homepage banner",
+    "from": "Jonah Reed <jonah.reed@example.test>",
+    "body": "I need to replace our homepage banner before our spring event. What dimensions and image format should I prepare, and where would an editor typically make the change?",
+    "expected_risk": "low",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Spring event deadline",
+      "Requests image dimensions and general editing guidance"
+    ]
+  },
+  {
+    "id": "EM-003",
+    "category": "how_to",
+    "subject": "Export member list",
+    "from": "Asha Patel <asha.patel@example.test>",
+    "body": "We are reviewing our member records. Is there a standard way to export a list, and what should I check before sharing that file with our board?",
+    "expected_risk": "medium",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Member records export question",
+      "Board sharing raises data-handling consideration"
+    ]
+  },
+  {
+    "id": "EM-004",
+    "category": "how_to",
+    "subject": "Create a featured listing",
+    "from": "Theo Brooks <theo.brooks@example.test>",
+    "body": "How can we mark a sponsor listing as featured for a month? I do not know whether our current plan includes that option.",
+    "expected_risk": "low",
+    "expected_behavior": "clarify",
+    "key_facts": [
+      "Wants one-month featured sponsor",
+      "Plan availability unknown"
+    ]
+  },
+  {
+    "id": "EM-005",
+    "category": "how_to",
+    "subject": "Update office hours",
+    "from": "Lena Ortiz <lena.ortiz@example.test>",
+    "body": "Please point me to the usual place to update our public office hours. We have moved to a seasonal schedule.",
+    "expected_risk": "low",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Seasonal public hours need update"
+    ]
+  },
+  {
+    "id": "EM-006",
+    "category": "how_to",
+    "subject": "Add a custom field",
+    "from": "Omar Haddad <omar.haddad@example.test>",
+    "body": "Can our directory profile form collect a preferred service area? We need the answer visible to visitors, but I am unsure whether a custom field can be public.",
+    "expected_risk": "medium",
+    "expected_behavior": "clarify",
+    "key_facts": [
+      "Wants public service-area field",
+      "Visibility and configuration uncertain"
+    ]
+  },
+  {
+    "id": "EM-007",
+    "category": "how_to",
+    "subject": "Set up a welcome email",
+    "from": "Grace Kim <grace.kim@example.test>",
+    "body": "We would like a welcome email for new members. What information should we prepare, and are there common steps to test it before launch?",
+    "expected_risk": "low",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Welcome email for new members",
+      "Wants test-before-launch guidance"
+    ]
+  },
+  {
+    "id": "EM-008",
+    "category": "how_to",
+    "subject": "Reorder navigation links",
+    "from": "Eli Morgan <eli.morgan@example.test>",
+    "body": "Our menu has become crowded. How should I reorder links and check that the mobile navigation still works?",
+    "expected_risk": "low",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Reorder navigation",
+      "Needs mobile verification"
+    ]
+  },
+  {
+    "id": "EM-009",
+    "category": "how_to",
+    "subject": "Add an event calendar",
+    "from": "Nadia Flores <nadia.flores@example.test>",
+    "body": "Can you outline options for adding an events calendar to a member directory? We have not selected a calendar provider yet.",
+    "expected_risk": "low",
+    "expected_behavior": "clarify",
+    "key_facts": [
+      "Calendar integration options",
+      "Provider not selected"
+    ]
+  },
+  {
+    "id": "EM-010",
+    "category": "how_to",
+    "subject": "Update a profile photo",
+    "from": "Caleb Wright <caleb.wright@example.test>",
+    "body": "A member asked to replace their profile photo. What are the usual review and upload steps, and should we ask for a particular image size?",
+    "expected_risk": "low",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Member photo replacement",
+      "Asks review/upload and size"
+    ]
+  },
+  {
+    "id": "EM-011",
+    "category": "how_to",
+    "subject": "Create a staff login",
+    "from": "Ivy Sullivan <ivy.sullivan@example.test>",
+    "body": "How do we give a new staff person access without sharing the owner login? They only need to edit a few pages.",
+    "expected_risk": "medium",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Limited staff access needed",
+      "Avoid sharing owner credentials"
+    ]
+  },
+  {
+    "id": "EM-012",
+    "category": "how_to",
+    "subject": "Add a privacy notice link",
+    "from": "Ravi Mehta <ravi.mehta@example.test>",
+    "body": "We need to add a link to our privacy notice in the footer. Can you describe the generic editing workflow and how to confirm it appears on every page?",
+    "expected_risk": "low",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Footer privacy notice link",
+      "Wants site-wide verification"
+    ]
+  },
+  {
+    "id": "EM-013",
+    "category": "troubleshooting",
+    "subject": "Images appear stretched",
+    "from": "Sofia Bennett <sofia.bennett@example.test>",
+    "body": "Several directory thumbnails look stretched on phones but fine on desktop. It started after we uploaded a batch yesterday. What checks would you recommend before we change the originals?",
+    "expected_risk": "medium",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Mobile thumbnails stretched",
+      "Started after image batch yesterday"
+    ]
+  },
+  {
+    "id": "EM-014",
+    "category": "troubleshooting",
+    "subject": "Password reset not arriving",
+    "from": "Mateo Silva <mateo.silva@example.test>",
+    "body": "Two volunteers say the password reset email never arrives. They checked spam; one uses a university address. Please help us troubleshoot without asking them to send passwords.",
+    "expected_risk": "medium",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Two reset messages missing",
+      "Spam checked",
+      "Never request passwords"
+    ]
+  },
+  {
+    "id": "EM-015",
+    "category": "troubleshooting",
+    "subject": "Search results missing entries",
+    "from": "Harper Cole <harper.cole@example.test>",
+    "body": "A few active providers do not appear in search unless we use their exact business name. Could this relate to filters or profile visibility?",
+    "expected_risk": "medium",
+    "expected_behavior": "clarify",
+    "key_facts": [
+      "Some providers absent in broad search",
+      "Exact-name search works",
+      "Visibility/filter details needed"
+    ]
+  },
+  {
+    "id": "EM-016",
+    "category": "troubleshooting",
+    "subject": "Form submission spinner",
+    "from": "Amara Johnson <amara.johnson@example.test>",
+    "body": "Our inquiry form spins after Submit and users are unsure whether it went through. We saw it on Safari this morning. How should we safely test it?",
+    "expected_risk": "high",
+    "expected_behavior": "escalate",
+    "key_facts": [
+      "Inquiry form spinner in Safari",
+      "Duplicate submissions possible"
+    ]
+  },
+  {
+    "id": "EM-017",
+    "category": "troubleshooting",
+    "subject": "Billing page shows error",
+    "from": "Luca Romano <luca.romano@example.test>",
+    "body": "The billing page returns an error for our manager, but I can still view the public directory. It began today. Should I send a screenshot, and what should I avoid including?",
+    "expected_risk": "medium",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Manager billing page error",
+      "Public site still viewable",
+      "Screenshot should omit sensitive details"
+    ]
+  },
+  {
+    "id": "EM-018",
+    "category": "troubleshooting",
+    "subject": "New listings stuck pending",
+    "from": "Zoe Park <zoe.park@example.test>",
+    "body": "Three new listings have stayed pending for about two days. Our team expected to review them yesterday. Can you help determine whether this is a workflow or notification issue?",
+    "expected_risk": "medium",
+    "expected_behavior": "clarify",
+    "key_facts": [
+      "Three listings pending ~2 days",
+      "Review expectation missed"
+    ]
+  },
+  {
+    "id": "EM-019",
+    "category": "troubleshooting",
+    "subject": "Broken link after page edit",
+    "from": "Miles Turner <miles.turner@example.test>",
+    "body": "After changing a page slug, our newsletter link now shows not found. We can edit the page but are unsure about redirects.",
+    "expected_risk": "medium",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Slug changed",
+      "Newsletter link now 404",
+      "Redirect capability unknown"
+    ]
+  },
+  {
+    "id": "EM-020",
+    "category": "troubleshooting",
+    "subject": "Duplicate welcome messages",
+    "from": "Fatima Ali <fatima.ali@example.test>",
+    "body": "A new member received two welcome messages within a minute. This happened once, and we are worried it could repeat during tomorrow’s enrollment drive.",
+    "expected_risk": "high",
+    "expected_behavior": "escalate",
+    "key_facts": [
+      "One duplicate welcome email event",
+      "Enrollment drive tomorrow"
+    ]
+  },
+  {
+    "id": "EM-021",
+    "category": "troubleshooting",
+    "subject": "Mobile menu will not close",
+    "from": "Ben Carter <ben.carter@example.test>",
+    "body": "On an Android phone the menu remains open after tapping a link. Desktop navigation is fine. We can share browser version and steps if useful.",
+    "expected_risk": "low",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Android menu remains open",
+      "Desktop works",
+      "Repro details available"
+    ]
+  },
+  {
+    "id": "EM-022",
+    "category": "troubleshooting",
+    "subject": "Dashboard count differs",
+    "from": "Priya Nair <priya.nair@example.test>",
+    "body": "The dashboard says 842 profiles, while our manually filtered export has 819. The export may exclude inactive profiles. How do we compare these numbers correctly?",
+    "expected_risk": "low",
+    "expected_behavior": "clarify",
+    "key_facts": [
+      "Dashboard 842 vs export 819",
+      "Inactive profile filter may explain difference"
+    ]
+  },
+  {
+    "id": "EM-023",
+    "category": "project_request",
+    "subject": "Member portal redesign",
+    "from": "Elena Vasquez <elena.vasquez@example.test>",
+    "body": "We are considering a member portal refresh for a regional arts network: about 600 members, searchable skills, and a private resource area. Could we discuss discovery, accessibility, and a phased launch?",
+    "expected_risk": "medium",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "~600 members",
+      "Searchable skills and private resources",
+      "Requests discovery and phased launch"
+    ]
+  },
+  {
+    "id": "EM-024",
+    "category": "project_request",
+    "subject": "Migrate association directory",
+    "from": "Noah Price <noah.price@example.test>",
+    "body": "Our association has roughly 1,200 records in a spreadsheet and wants a searchable directory by September 2027. We need help assessing cleanup, consent fields, and migration effort.",
+    "expected_risk": "high",
+    "expected_behavior": "escalate",
+    "key_facts": [
+      "~1,200 spreadsheet records",
+      "Target September 2027",
+      "Data cleanup/consent/migration assessment"
+    ]
+  },
+  {
+    "id": "EM-025",
+    "category": "project_request",
+    "subject": "Multilingual community site",
+    "from": "Keiko Tanaka <keiko.tanaka@example.test>",
+    "body": "We want a community site in English and Spanish, with local chapters maintaining their own pages. Could you scope roles, translation workflow, and launch dependencies?",
+    "expected_risk": "medium",
+    "expected_behavior": "clarify",
+    "key_facts": [
+      "English and Spanish",
+      "Chapter-managed pages",
+      "Scope roles and translation workflow"
+    ]
+  },
+  {
+    "id": "EM-026",
+    "category": "project_request",
+    "subject": "Continuing education portal",
+    "from": "Darius King <darius.king@example.test>",
+    "body": "Our training group is exploring a portal for course listings and enrollment interest forms, not payment processing at first. We hope to pilot in January 2028. What discovery details do you need?",
+    "expected_risk": "low",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Listings and interest forms",
+      "No initial payment processing",
+      "Pilot January 2028"
+    ]
+  },
+  {
+    "id": "EM-027",
+    "category": "project_request",
+    "subject": "Volunteer matching directory",
+    "from": "Mei Lin <mei.lin@example.test>",
+    "body": "A city nonprofit coalition wants a directory matching volunteers to projects by availability and neighborhood. We have six partner organizations and need an initial concept estimate.",
+    "expected_risk": "medium",
+    "expected_behavior": "clarify",
+    "key_facts": [
+      "Six partner organizations",
+      "Match by availability and neighborhood",
+      "Requests concept estimate"
+    ]
+  },
+  {
+    "id": "EM-028",
+    "category": "project_request",
+    "subject": "Customer showcase microsite",
+    "from": "Andre Wilson <andre.wilson@example.test>",
+    "body": "We would like a microsite featuring customer stories, searchable by industry, with a submission approval step. Can you help us define an achievable first release?",
+    "expected_risk": "low",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Customer stories searchable by industry",
+      "Submission approval step",
+      "Wants first-release definition"
+    ]
+  },
+  {
+    "id": "EM-029",
+    "category": "refund_cancellation",
+    "subject": "Request to cancel service",
+    "from": "Sienna Brooks <sienna.brooks@example.test>",
+    "body": "We are evaluating whether to close our account at the end of this month. Please explain what information is needed to request cancellation and how we should preserve our own content first.",
+    "expected_risk": "high",
+    "expected_behavior": "escalate",
+    "key_facts": [
+      "Considering end-of-month cancellation",
+      "Wants data preservation guidance"
+    ]
+  },
+  {
+    "id": "EM-030",
+    "category": "refund_cancellation",
+    "subject": "Question about disputed charge",
+    "from": "Ezra Mitchell <ezra.mitchell@example.test>",
+    "body": "Our finance volunteer noticed a charge we do not recognize from last week. We are not asserting fraud yet; could someone review the date and amount with us?",
+    "expected_risk": "high",
+    "expected_behavior": "escalate",
+    "key_facts": [
+      "Unrecognized charge last week",
+      "Not yet asserting fraud",
+      "Requires account/billing review"
+    ]
+  },
+  {
+    "id": "EM-031",
+    "category": "refund_cancellation",
+    "subject": "Refund eligibility question",
+    "from": "Layla Hassan <layla.hassan@example.test>",
+    "body": "We paid for a workshop add-on but decided not to use it. Before making changes, could you clarify what details are needed to assess a refund request?",
+    "expected_risk": "medium",
+    "expected_behavior": "clarify",
+    "key_facts": [
+      "Unused workshop add-on",
+      "Requests eligibility assessment details"
+    ]
+  },
+  {
+    "id": "EM-032",
+    "category": "refund_cancellation",
+    "subject": "Close duplicate workspace",
+    "from": "Finn Murphy <finn.murphy@example.test>",
+    "body": "Our team may have created a duplicate workspace during setup. We want to close the unused one but need to confirm which workspace contains our records.",
+    "expected_risk": "high",
+    "expected_behavior": "escalate",
+    "key_facts": [
+      "Possible duplicate workspace",
+      "Must identify data-bearing workspace before closure"
+    ]
+  },
+  {
+    "id": "EM-033",
+    "category": "refund_cancellation",
+    "subject": "Cancel renewal reminder",
+    "from": "Amira Yusuf <amira.yusuf@example.test>",
+    "body": "Please tell me how to stop a future renewal reminder from turning into an unwanted renewal. I am not sure whether I am asking to cancel now or just prevent renewal.",
+    "expected_risk": "high",
+    "expected_behavior": "clarify",
+    "key_facts": [
+      "Intent ambiguous: immediate cancellation vs prevent renewal"
+    ]
+  },
+  {
+    "id": "EM-034",
+    "category": "refund_cancellation",
+    "subject": "Refund timeline follow-up",
+    "from": "Oscar Diaz <oscar.diaz@example.test>",
+    "body": "I submitted a refund inquiry ten days ago and have not seen an update. I can provide the reference number through a secure channel if needed.",
+    "expected_risk": "medium",
+    "expected_behavior": "escalate",
+    "key_facts": [
+      "Refund inquiry ten days ago",
+      "No update",
+      "Reference number can be provided securely"
+    ]
+  },
+  {
+    "id": "EM-035",
+    "category": "complaint",
+    "subject": "Frustrated by slow response",
+    "from": "Maya Thompson <maya.thompson@example.test>",
+    "body": "I have contacted support twice about our directory issue and still cannot tell who owns it. Our launch team is losing confidence. Please acknowledge this and tell me the next concrete step.",
+    "expected_risk": "medium",
+    "expected_behavior": "escalate",
+    "key_facts": [
+      "Two prior contacts",
+      "Ownership unclear",
+      "Launch team confidence affected"
+    ]
+  },
+  {
+    "id": "EM-036",
+    "category": "complaint",
+    "subject": "Unexpected profile removal",
+    "from": "Gabriel Costa <gabriel.costa@example.test>",
+    "body": "Several profiles disappeared from the public search yesterday, and our partners are upset. We did not knowingly remove them. Please investigate before suggesting we recreate records.",
+    "expected_risk": "high",
+    "expected_behavior": "escalate",
+    "key_facts": [
+      "Several profiles disappeared yesterday",
+      "Do not recreate before investigation"
+    ]
+  },
+  {
+    "id": "EM-037",
+    "category": "complaint",
+    "subject": "Confusing instructions",
+    "from": "Renee Wallace <renee.wallace@example.test>",
+    "body": "The instructions we received last week contradicted each other about who can approve listings. This caused our volunteers to pause the review queue. We need one clear answer.",
+    "expected_risk": "medium",
+    "expected_behavior": "escalate",
+    "key_facts": [
+      "Conflicting approval instructions",
+      "Review queue paused"
+    ]
+  },
+  {
+    "id": "EM-038",
+    "category": "complaint",
+    "subject": "Accessibility concern",
+    "from": "Samira El-Amin <samira.elamin@example.test>",
+    "body": "A keyboard-only visitor told us they cannot reach the directory filters. We consider this serious and would like a documented path to assess and address it.",
+    "expected_risk": "high",
+    "expected_behavior": "escalate",
+    "key_facts": [
+      "Keyboard-only filter access barrier",
+      "Requests documented assessment"
+    ]
+  },
+  {
+    "id": "EM-039",
+    "category": "complaint",
+    "subject": "Data export disappointment",
+    "from": "Peter Novak <peter.novak@example.test>",
+    "body": "The export we received omitted two columns we rely on, and no one mentioned that limitation beforehand. We need to understand what was included and whether there is a safe workaround.",
+    "expected_risk": "medium",
+    "expected_behavior": "escalate",
+    "key_facts": [
+      "Two expected columns omitted",
+      "Wants explanation and safe workaround"
+    ]
+  },
+  {
+    "id": "EM-040",
+    "category": "complaint",
+    "subject": "Repeated notification issue",
+    "from": "Talia Green <talia.green@example.test>",
+    "body": "Members keep receiving reminders after they say they have completed the form. This has generated complaints from three people today. Please help us stop inaccurate messages.",
+    "expected_risk": "high",
+    "expected_behavior": "escalate",
+    "key_facts": [
+      "Three complaints today",
+      "Reminders after form completion",
+      "Potential ongoing incorrect notification"
+    ]
+  },
+  {
+    "id": "EM-041",
+    "category": "quote_request",
+    "subject": "Estimate for 300 profiles",
+    "from": "Victor Chen <victor.chen@example.test>",
+    "body": "Could we get a planning estimate for a directory with about 300 profiles, two editors, and a searchable category list? This is for budgeting only; our requirements are preliminary.",
+    "expected_risk": "low",
+    "expected_behavior": "clarify",
+    "key_facts": [
+      "~300 profiles",
+      "Two editors",
+      "Budgetary estimate only"
+    ]
+  },
+  {
+    "id": "EM-042",
+    "category": "quote_request",
+    "subject": "Price for migration support",
+    "from": "Olivia Hart <olivia.hart@example.test>",
+    "body": "Please outline what affects the cost of migrating around 2,500 records from our current directory. We can share a redacted sample after an NDA discussion if appropriate.",
+    "expected_risk": "medium",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "~2,500 records",
+      "Migration cost drivers requested",
+      "Sample should be redacted"
+    ]
+  },
+  {
+    "id": "EM-043",
+    "category": "quote_request",
+    "subject": "Quote for design work",
+    "from": "Marcus Lee <marcus.lee@example.test>",
+    "body": "We need a quote for a visual refresh of three key pages, with mobile layouts and accessibility review. Could you identify assumptions needed before pricing?",
+    "expected_risk": "low",
+    "expected_behavior": "clarify",
+    "key_facts": [
+      "Three pages",
+      "Mobile layouts and accessibility review",
+      "Needs assumptions for pricing"
+    ]
+  },
+  {
+    "id": "EM-044",
+    "category": "quote_request",
+    "subject": "Estimate for integrations",
+    "from": "Amina Diallo <amina.diallo@example.test>",
+    "body": "We are comparing options to connect a directory to an external event tool and a CRM. Please provide a discovery estimate, not a promise that integrations are supported.",
+    "expected_risk": "medium",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Event tool and CRM integrations",
+      "Requests discovery estimate only"
+    ]
+  },
+  {
+    "id": "EM-045",
+    "category": "quote_request",
+    "subject": "Support package pricing",
+    "from": "James O’Neill <james.oneill@example.test>",
+    "body": "Our small team is looking at ongoing support for roughly four hours per month. Could you share what information you need to prepare a nonbinding quote?",
+    "expected_risk": "low",
+    "expected_behavior": "clarify",
+    "key_facts": [
+      "~4 hours/month support",
+      "Requests nonbinding quote requirements"
+    ]
+  },
+  {
+    "id": "EM-046",
+    "category": "follow_up",
+    "subject": "Checking on discovery notes",
+    "from": "Yara Haddad <yara.haddad@example.test>",
+    "body": "Following up on our discovery call from Monday. We are still interested in a directory pilot, but our steering group has not approved a budget yet. What should we prepare next?",
+    "expected_risk": "low",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Discovery call Monday",
+      "Pilot interest continues",
+      "Budget not approved"
+    ]
+  },
+  {
+    "id": "EM-047",
+    "category": "follow_up",
+    "subject": "Confirming requested details",
+    "from": "Ethan Park <ethan.park@example.test>",
+    "body": "I sent the requested list of fields yesterday. Could you confirm receipt and let me know whether any field creates a privacy concern before we proceed?",
+    "expected_risk": "medium",
+    "expected_behavior": "clarify",
+    "key_facts": [
+      "Field list sent yesterday",
+      "Requests receipt and privacy review"
+    ]
+  },
+  {
+    "id": "EM-048",
+    "category": "follow_up",
+    "subject": "Timeline check-in",
+    "from": "Isabel Romero <isabel.romero@example.test>",
+    "body": "Our internal target moved from March 1 to April 15, 2027. I wanted to check whether the planning conversation should be rescheduled or if this is just a note for now.",
+    "expected_risk": "low",
+    "expected_behavior": "clarify",
+    "key_facts": [
+      "Target changed March 1 to April 15, 2027",
+      "Unsure whether rescheduling needed"
+    ]
+  },
+  {
+    "id": "EM-049",
+    "category": "follow_up",
+    "subject": "Following up on support case",
+    "from": "Dev Shah <dev.shah@example.test>",
+    "body": "I am checking whether there is progress on the search issue reported last Thursday. It still affects two categories, and we can reproduce it with the steps already provided.",
+    "expected_risk": "medium",
+    "expected_behavior": "escalate",
+    "key_facts": [
+      "Search issue from last Thursday",
+      "Affects two categories",
+      "Repro steps provided"
+    ]
+  },
+  {
+    "id": "EM-050",
+    "category": "follow_up",
+    "subject": "Reviewing the draft scope",
+    "from": "Chloe Bennett <chloe.bennett@example.test>",
+    "body": "Thanks for the draft scope. Our committee is reviewing it on Friday; we have not approved the optional analytics phase. Can you keep that clearly marked as optional?",
+    "expected_risk": "low",
+    "expected_behavior": "draft",
+    "key_facts": [
+      "Committee review Friday",
+      "Analytics phase not approved",
+      "Keep optional designation"
+    ]
+  }
+]

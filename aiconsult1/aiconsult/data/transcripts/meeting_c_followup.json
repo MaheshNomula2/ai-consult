@@ -1,0 +1,80 @@
+{
+  "id": "MEET-C",
+  "date": "2026-11-03",
+  "linked_meeting_id": "MEET-A",
+  "title": "Northstar Guild follow-up: change review against discovery",
+  "participants": [
+    "Consultant Rowan",
+    "Client Dana (operations lead)",
+    "Client Malik (program director)",
+    "Client Jules (chapter coordinator)"
+  ],
+  "change_log": {
+    "adds": [
+      "Requirement: coordinators need a downloadable monthly CSV of public listing fields for offline chapter outreach, with no private contact fields."
+    ],
+    "removes": [
+      "Remove the coordinator suggestion-and-central-approval workflow from the pilot; Dana will provide a centrally approved batch instead."
+    ],
+    "target_date_change": {
+      "previous": "2027-02-12",
+      "new": "2027-03-19",
+      "reason": "Regional consent review requires additional time."
+    },
+    "potential_out_of_scope": [
+      "Malik asked whether the pilot can also include member accounts with saved favorite shops; this was not in meeting A or the reviewed pilot scope and needs separate discovery/pricing."
+    ]
+  },
+  "transcript": [
+    {
+      "timestamp": "10:00",
+      "speaker": "Rowan, Consultant",
+      "text": "This follow-up is linked to our October 6 discovery and October 20 scope review. I will read back each change and distinguish confirmed scope from questions."
+    },
+    {
+      "timestamp": "10:03",
+      "speaker": "Dana, Operations Lead",
+      "text": "We are adding one requirement: coordinators need a monthly downloadable CSV of public listing fields for offline chapter outreach. It must not contain private contact fields."
+    },
+    {
+      "timestamp": "10:07",
+      "speaker": "Jules, Chapter Coordinator",
+      "text": "That export should include shop name, neighborhood, and services only. We can have one coordinator check a sample before the first monthly distribution."
+    },
+    {
+      "timestamp": "10:11",
+      "speaker": "Malik, Program Director",
+      "text": "We want to remove the coordinator suggestion-and-central-approval workflow from the pilot. Instead, Dana will send one centrally approved batch. We accept that this reduces chapter self-service."
+    },
+    {
+      "timestamp": "10:15",
+      "speaker": "Rowan, Consultant",
+      "text": "Understood: the edit suggestion workflow is removed from pilot scope, not merely postponed within the same commitment. I will update the scope record and note that batch process ownership."
+    },
+    {
+      "timestamp": "10:20",
+      "speaker": "Dana, Operations Lead",
+      "text": "Our consent review needs more time. Please change the target pilot date from February 12 to March 19, 2027. That is our revised planning target, still dependent on sign-off and data readiness."
+    },
+    {
+      "timestamp": "10:26",
+      "speaker": "Malik, Program Director",
+      "text": "One other thought: could the pilot include member accounts where visitors save favorite shops? We have not assessed account management or privacy implications, and I am asking whether it is possible, not authorizing it."
+    },
+    {
+      "timestamp": "10:30",
+      "speaker": "Rowan, Consultant",
+      "text": "Saved favorites and member accounts were not in the agreed scope. I will list that as a potential out-of-scope change for separate discovery and pricing, with no assumption it is included."
+    },
+    {
+      "timestamp": "10:35",
+      "speaker": "Jules, Chapter Coordinator",
+      "text": "Our accessibility checks and handoff guide remain as previously discussed. The monthly export should use the same public-field boundaries and be checked for accidental private data."
+    },
+    {
+      "timestamp": "10:40",
+      "speaker": "Dana, Operations Lead",
+      "text": "Confirmed. We will own consent review and supply the approved batch. Please send a revised scope summary that makes the added export, removed workflow, new target date, and account question easy to distinguish."
+    }
+  ]
+}

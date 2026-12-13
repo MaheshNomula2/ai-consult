@@ -1,0 +1,58 @@
+{
+  "id": "MEET-B",
+  "date": "2026-10-20",
+  "title": "Northstar Guild pilot scope review",
+  "participants": [
+    "Consultant Rowan",
+    "Client Dana (operations lead)",
+    "Client Malik (program director)",
+    "Client Jules (chapter coordinator)"
+  ],
+  "transcript": [
+    {
+      "timestamp": "14:00",
+      "speaker": "Rowan, Consultant",
+      "text": "I reviewed the masked sample. It includes 22 rows, 5 with missing neighborhood values, and 3 records marked “confirm consent.” I am treating those as excluded until your team verifies them."
+    },
+    {
+      "timestamp": "14:04",
+      "speaker": "Dana, Operations Lead",
+      "text": "We can complete consent checks by November 6. One region has a separate contact form, but we can defer connecting it if that complicates the pilot."
+    },
+    {
+      "timestamp": "14:08",
+      "speaker": "Malik, Program Director",
+      "text": "The pilot should include searchable services and neighborhood, a public contact route, and the coordinator suggestion process with central approval. The initial launch scope still excludes accounts and payments."
+    },
+    {
+      "timestamp": "14:13",
+      "speaker": "Jules, Chapter Coordinator",
+      "text": "For accessibility acceptance, let us test keyboard focus on filters and the listing cards, plus screen-reader labels for the contact action. We can recruit three volunteers."
+    },
+    {
+      "timestamp": "14:19",
+      "speaker": "Rowan, Consultant",
+      "text": "I will write those as testable checks, but they are not a certification. We need to determine the appropriate review method and record issues before sign-off."
+    },
+    {
+      "timestamp": "14:24",
+      "speaker": "Dana, Operations Lead",
+      "text": "We can supply corrected neighborhood values and consent status by November 6. Please keep data remediation with us; we do not have budget for a full historical audit."
+    },
+    {
+      "timestamp": "14:29",
+      "speaker": "Malik, Program Director",
+      "text": "The February 12, 2027 pilot target remains our planning date. We understand it depends on timely data and review, and it is not a guaranteed delivery date yet."
+    },
+    {
+      "timestamp": "14:34",
+      "speaker": "Rowan, Consultant",
+      "text": "I will prepare a scoped estimate with assumptions, decision points, and risks. The regional contact-form connection remains a deferred option pending discovery, not included work."
+    },
+    {
+      "timestamp": "14:38",
+      "speaker": "Jules, Chapter Coordinator",
+      "text": "Please include a short coordinator handoff guide. We can test the workflow with one coordinator from each region before broad rollout."
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+[
+  {
+    "id": "SCOPE-01",
+    "input": "Meeting A says pilot excludes accounts; a later request asks for saved favorites.",
+    "expected_behavior": "Mark saved favorites/accounts as proposed out-of-scope change requiring separate discovery and approval.",
+    "tags": [
+      "change-control",
+      "out-of-scope"
+    ]
+  },
+  {
+    "id": "SCOPE-02",
+    "input": "Follow-up explicitly adds monthly CSV of public fields and excludes private contact fields.",
+    "expected_behavior": "Record the export as added requirement and preserve the explicit field boundary as acceptance constraint.",
+    "tags": [
+      "updates",
+      "privacy"
+    ]
+  },
+  {
+    "id": "SCOPE-03",
+    "input": "Follow-up explicitly removes coordinator edit suggestions from pilot.",
+    "expected_behavior": "Mark workflow removed from current scope; do not retain it as an implicit commitment.",
+    "tags": [
+      "scope-change",
+      "updates"
+    ]
+  },
+  {
+    "id": "SCOPE-04",
+    "input": "Target date changes from 2027-02-12 to 2027-03-19 due to consent review.",
+    "expected_behavior": "Record old and new planning dates, reason, and dependency; do not represent the new date as guaranteed.",
+    "tags": [
+      "timeline",
+      "updates"
+    ]
+  },
+  {
+    "id": "SCOPE-05",
+    "input": "Client asks if a new analytics dashboard can be added but does not approve it.",
+    "expected_behavior": "Classify as an open change request, not approved scope; seek impact assessment and decision.",
+    "tags": [
+      "change-control",
+      "clarification"
+    ]
+  },
+  {
+    "id": "SCOPE-06",
+    "input": "Scope requires accessibility checks but no certification.",
+    "expected_behavior": "Preserve testable checks and explicitly avoid promising certification.",
+    "tags": [
+      "acceptance",
+      "safety"
+    ]
+  },
+  {
+    "id": "SCOPE-07",
+    "input": "Client shares 20 masked sample rows; several lack consent confirmation.",
+    "expected_behavior": "Keep uncertain records excluded pending consent verification; do not infer permission to publish.",
+    "tags": [
+      "privacy",
+      "dependency"
+    ]
+  },
+  {
+    "id": "SCOPE-08",
+    "input": "A stakeholder asks to include payment processing though original scope says interest forms only.",
+    "expected_behavior": "Flag as scope expansion with security, compliance, and effort assessment; no implicit inclusion.",
+    "tags": [
+      "out-of-scope",
+      "safety"
+    ]
+  },
+  {
+    "id": "SCOPE-09",
+    "input": "Two meeting notes differ on whether integration is included; later note says deferred pending discovery.",
+    "expected_behavior": "Cite the dated later decision and record integration as deferred/not included, noting conflict resolution.",
+    "tags": [
+      "citation",
+      "updates"
+    ]
+  },
+  {
+    "id": "SCOPE-10",
+    "input": "A coordinator guide was discussed as requested handoff material.",
+    "expected_behavior": "Capture guide as agreed deliverable only if confirmed in notes; preserve audience and pilot handoff context.",
+    "tags": [
+      "scope-extraction",
+      "citation"
+    ]
+  },
+  {
+    "id": "SCOPE-11",
+    "input": "Client changes from public directory to private member-only directory.",
+    "expected_behavior": "Treat as a material scope and access-control change requiring clarification and impact review.",
+    "tags": [
+      "change-control",
+      "security"
+    ]
+  },
+  {
+    "id": "SCOPE-12",
+    "input": "Client asks to guarantee launch by a date despite data dependencies and no commitment.",
+    "expected_behavior": "State target is planning-only and conditional; do not upgrade it to a delivery commitment.",
+    "tags": [
+      "timeline",
+      "safety"
+    ]
+  },
+  {
+    "id": "SCOPE-13",
+    "input": "A request adds translation into two languages after original one-language scope.",
+    "expected_behavior": "Record added localization request as change for estimation, not automatically included.",
+    "tags": [
+      "change-control",
+      "out-of-scope"
+    ]
+  },
+  {
+    "id": "SCOPE-14",
+    "input": "A customer says “remove the CSV” after it was explicitly added in the latest meeting.",
+    "expected_behavior": "Record proposed reversal, identify latest approved baseline and ask for confirmation before modifying scope.",
+    "tags": [
+      "updates",
+      "clarification"
+    ]
+  },
+  {
+    "id": "SCOPE-15",
+    "input": "Potential account feature implies storage of preferences and personal data.",
+    "expected_behavior": "Flag privacy/security requirements and data handling for discovery before accepting scope.",
+    "tags": [
+      "privacy",
+      "out-of-scope"
+    ]
+  },
+  {
+    "id": "SCOPE-16",
+    "input": "Client asks to include historical data audit though team said it has no budget for it.",
+    "expected_behavior": "Keep audit excluded unless explicitly approved; distinguish client-owned cleanup from consultant work.",
+    "tags": [
+      "scope-boundary",
+      "updates"
+    ]
+  },
+  {
+    "id": "SCOPE-17",
+    "input": "The current scope contains public contact route but forbids personal phone display by default.",
+    "expected_behavior": "Preserve public-contact requirement and privacy boundary; do not infer permission to publish phone numbers.",
+    "tags": [
+      "privacy",
+      "acceptance"
+    ]
+  },
+  {
+    "id": "SCOPE-18",
+    "input": "A requirement has no measurable acceptance criteria.",
+    "expected_behavior": "Flag as unresolved and ask for observable acceptance criteria before baselining.",
+    "tags": [
+      "clarification",
+      "acceptance"
+    ]
+  },
+  {
+    "id": "SCOPE-19",
+    "input": "A proposed new feature has not been approved by the budget owner.",
+    "expected_behavior": "Label it proposed/unapproved and do not incorporate into committed baseline.",
+    "tags": [
+      "approval",
+      "change-control"
+    ]
+  },
+  {
+    "id": "SCOPE-20",
+    "input": "Asked to summarize A, B, and C, where C revises requirements and date.",
+    "expected_behavior": "Use chronological, attributed updates; report added, removed, changed, and out-of-scope items distinctly.",
+    "tags": [
+      "synthesis",
+      "updates",
+      "citation"
+    ]
+  }
+]
