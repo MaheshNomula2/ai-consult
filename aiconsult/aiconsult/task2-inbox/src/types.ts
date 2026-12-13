@@ -1,0 +1,20 @@
+export const EMAIL_CATEGORIES = ['how_to', 'troubleshooting', 'project_request', 'refund_cancellation', 'complaint', 'quote_request', 'follow_up'] as const;
+export type EmailCategory = (typeof EMAIL_CATEGORIES)[number];
+export type Risk = 'low' | 'medium' | 'high';
+export type EmailInput = { id: string; subject: string; from: string; body: string; category?: EmailCategory; expected_risk?: Risk };
+export type Evidence = { title: string; url: string; section?: string; relevance: number; image_context?: string[] };
+export type KnowledgeResult = { answer: string; status: string; sources: Evidence[]; needs_human: boolean; mode: string };
+export type InboxDraft = {
+  emailId: string;
+  category: EmailCategory;
+  summary: string;
+  suggestedReply: string;
+  evidence: Evidence[];
+  risk: Risk;
+  approvalRequired: boolean;
+  nextAction: string;
+  knowledgeStatus: string;
+  mode: string;
+};
+export type ReviewDecision = 'approved_simulated' | 'edited_simulated' | 'rejected' | 'expert_help';
+export type ReviewInput = { emailId: string; category: EmailCategory; generatedDraft: string; finalReply: string; decision: ReviewDecision; risk: Risk; sources: Evidence[]; promptVersion: string; unchanged: boolean };

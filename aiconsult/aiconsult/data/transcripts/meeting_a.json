@@ -1,0 +1,63 @@
+{
+  "id": "MEET-A",
+  "date": "2026-10-06",
+  "title": "Northstar Guild directory discovery",
+  "participants": [
+    "Consultant Rowan",
+    "Client Dana (operations lead)",
+    "Client Malik (program director)",
+    "Client Jules (chapter coordinator)"
+  ],
+  "transcript": [
+    {
+      "timestamp": "09:00",
+      "speaker": "Rowan, Consultant",
+      "text": "Thanks for joining. I understand Northstar Guild coordinates independent repair workshops across four regions. Today let us identify the first release rather than assume a platform feature."
+    },
+    {
+      "timestamp": "09:03",
+      "speaker": "Dana, Operations Lead",
+      "text": "Correct. We have around 180 participating shops in a spreadsheet, plus about 35 instructors. The spreadsheet has inconsistent postal codes and some old contact details."
+    },
+    {
+      "timestamp": "09:07",
+      "speaker": "Malik, Program Director",
+      "text": "The immediate goal is a public searchable directory with shop name, neighborhood, services, and a contact route. We do not want personal phone numbers exposed by default."
+    },
+    {
+      "timestamp": "09:11",
+      "speaker": "Jules, Chapter Coordinator",
+      "text": "Four regional coordinators should be able to suggest edits for their own shops. I would like the central team to approve publication. We need to confirm whether that permission model is feasible."
+    },
+    {
+      "timestamp": "09:16",
+      "speaker": "Rowan, Consultant",
+      "text": "We can record that as a requirement to validate. For planning, who owns consent checks and outdated record cleanup? I do not want to assume imported data is publishable."
+    },
+    {
+      "timestamp": "09:20",
+      "speaker": "Dana, Operations Lead",
+      "text": "Our team will confirm permission to publish and mark uncertain records. We can provide a cleaned sample of about 20 rows, with contact details masked, by October 20."
+    },
+    {
+      "timestamp": "09:25",
+      "speaker": "Malik, Program Director",
+      "text": "Our preferred target is a pilot by February 12, 2027, ahead of our annual repair week. A full public launch can follow if the pilot is stable."
+    },
+    {
+      "timestamp": "09:29",
+      "speaker": "Jules, Chapter Coordinator",
+      "text": "Please include mobile accessibility checks. Many visitors arrive from phones, and some use keyboard navigation or screen readers."
+    },
+    {
+      "timestamp": "09:34",
+      "speaker": "Rowan, Consultant",
+      "text": "I will capture a public directory, controlled edit suggestions, central approval, privacy-conscious fields, data cleanup responsibilities, and an accessibility review. We still need to validate technical options, effort, and dependencies before a committed estimate."
+    },
+    {
+      "timestamp": "09:39",
+      "speaker": "Dana, Operations Lead",
+      "text": "That is right. We are not asking for payments or member accounts in this first pilot. Please make the assumptions explicit in the follow-up."
+    }
+  ]
+}
